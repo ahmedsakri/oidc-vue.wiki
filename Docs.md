@@ -141,5 +141,3 @@ The events available are:
   - `userUnloaded`
   - `userSignedOut`
   - `userSessionChanged`
-
-See [the sample project](https://github.com/ahmedsakri/oidc-vue/tree/v1.0.0/app/src/main.js) for more examples.
